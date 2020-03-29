@@ -41,7 +41,7 @@ To set the submenu popup, add it as an action.
 ### Submenu Hub
 <img src="https://i.imgur.com/4jEfme5.jpg" width="640" height="360" />
 
-The **Submenu Hub** is a special window that displays your submenu items as button shortcuts with widgets underneath. Follow the same steps as submenu popup but choose the Hub action instead.  
+The **Submenu Hub** is a special window that displays your submenu items as button shortcuts with widgets underneath. Follow the same steps as [submenu popup](https://github.com/jurialmunkey/skin.arctic.horizon/wiki/Submenus#submenu-popup) but choose the Hub action instead.  
 `Customise Home > Action > Common > Submenu Hub`
 
 The widgets in a submenu hub can be set by attaching a **Hub Widget** to a submenu item
@@ -53,6 +53,6 @@ When that submenu item is highlight, the hub widget set will be displayed undern
 ### Showcase Hub
 <img src="https://i.imgur.com/YsthldV.jpg" width="640" height="360" />
 
-The **Showcase Hub** functions similarly to the submenu hub. Like the submenu hub, the showcase hub is a special window that displays your submenu items as a row of items with widgets underneath. Just like the submenu hub, the widgets underneath are the associated "hub widgets".
+The **Showcase Hub** functions similarly to the [submenu hub](https://github.com/jurialmunkey/skin.arctic.horizon/wiki/Submenus#submenu-hub). Like the submenu hub, the showcase hub is a special window that displays your submenu items as a row of items with associated hub widgets underneath.
 
-In addition, the showcase hub also displays a background showcase which is based off the hub widget for the main menu item.
+In addition, the showcase hub also displays a background showcase which is based off the hub widget for the *main* menu item.
