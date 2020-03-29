@@ -1,3 +1,6 @@
+### Submenu Customisation
+<img src="https://i.imgur.com/8uzacRd.jpg" width="640" height="360" />
+
 Submenus in Arctic Horizon are handled differently to how how you might be normally accustomed.  
 There are four different ways that submenus are used in the skin:
 
@@ -10,9 +13,46 @@ There are four different ways that submenus are used in the skin:
 ### Submenu Widget
 <img src="https://i.imgur.com/K0EyO8y.jpg" width="640" height="360" />
 
-Simply put, the submenu widget shows your submenu items as a home screen widget.
+
+Simply put, the **Submenu Widget** shows your submenu items as a home screen widget.
 
 Set the submenu widget the same way you would set any other widget.  
 `Customise Home > Widgets > Choose Widget > Default Widgets > Other > Submenu Widget`
 
 <img src="https://i.imgur.com/irk7JJX.jpg" width="640" height="360" />
+
+
+
+### Submenu PopUp
+<img src="https://i.imgur.com/bj4HeJ5.jpg" width="640" height="360" />
+
+The **Submenu Popup** is an Action that you set to the shortcut of a main menu item. When you click on the main menu item, a dialog will popup with your submenu items.
+
+To set the submenu popup, add it as an action.  
+`Customise Home > Action > Common > Submenu Popup`
+
+<img src="https://i.imgur.com/wQ5aeTX.jpg" width="640" height="360" />
+
+<img src="https://i.imgur.com/voz3551.jpg" width="640" height="360" />
+
+<img src="https://i.imgur.com/YdT9b3k.jpg" width="640" height="360" />
+
+
+### Submenu Hub
+<img src="https://i.imgur.com/4jEfme5.jpg" width="640" height="360" />
+
+The **Submenu Hub** is a special window that displays your submenu items as button shortcuts with widgets underneath. Follow the same steps as submenu popup but choose the Hub action instead.  
+`Customise Home > Action > Common > Submenu Hub`
+
+The widgets in a submenu hub can be set by attaching a **Hub Widget** to a submenu item
+<img src="https://i.imgur.com/ciQKCep.jpg" width="640" height="360" />
+
+When that submenu item is highlight, the hub widget set will be displayed underneath. You can also set a fallback widget to use when no submenu widget is set. Set the fallback widget by choosing a hub widget for the associated *main* menu item.
+
+
+### Showcase Hub
+<img src="https://i.imgur.com/YsthldV.jpg" width="640" height="360" />
+
+The **Showcase Hub** functions similarly to the submenu hub. Like the submenu hub, the showcase hub is a special window that displays your submenu items as a row of items with widgets underneath. Just like the submenu hub, the widgets underneath are the associated "hub widgets".
+
+In addition, the showcase hub also displays a background showcase which is based off the hub widget for the main menu item.
