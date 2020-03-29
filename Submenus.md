@@ -4,10 +4,10 @@
 Submenus in Arctic Horizon are handled differently to how how you might be normally accustomed.  
 There are four different ways that submenus are used in the skin:
 
-* Submenu Widget
-* Submenu PopUp
-* Submenu Hub
-* Showcase Hub
+* [Submenu Widget](https://github.com/jurialmunkey/skin.arctic.horizon/wiki/Submenus#submenu-widget)
+* [Submenu Popup](https://github.com/jurialmunkey/skin.arctic.horizon/wiki/Submenus#submenu-popup)
+* [Submenu Hub](https://github.com/jurialmunkey/skin.arctic.horizon/wiki/Submenus#submenu-hub)
+* [Showcase Hub](https://github.com/jurialmunkey/skin.arctic.horizon/wiki/Submenus#showcase-hub)
 
 
 ### Submenu Widget
