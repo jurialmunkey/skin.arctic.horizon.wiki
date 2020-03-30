@@ -4,8 +4,7 @@
 https://github.com/jurialmunkey/skin.arctic.horizon/wiki/Submenus
 
 #### Q. Some hub buttons are hidden off screen. Why won't they scroll when I reach the right side?
-There are some Kodi limitations/issues with autosized buttons based off hidden lists.    
-You either need to reduce the number of items or reduce the length of the labels to fit all items on screen.  
+There are some Kodi limitations/issues with autosized buttons based off hidden lists. You either need to reduce the number of items or reduce the length of the labels to fit all items on screen.  
 Alternatively, you can disable auto-width buttons which will ensure scrolling works.  
 `Skin Settings > Home > Autowidth hub buttons (disable)`
 
