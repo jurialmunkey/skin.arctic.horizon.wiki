@@ -30,8 +30,7 @@ You can't. The sizing and cropping of clearlogos is not consistent enough to rep
 `Skin Settings > Background > Fallback image`
 
 #### Q. The skin feels sluggish. How can I improve performance?
-There is a Kodi issue where online plugin lists inside the info dialog slows down some systems.  
-You can turn off online information in these lists or disable some of the lists.  
+There is a Kodi issue where online plugin lists inside the info dialog slows down some systems. You can turn off online information in these lists or disable some of the lists.  
 `Skin Settings > Miscellaneous > Customise info dialog lists > Use online information (disable)`
 
 The background "waves" busy animation might cause slow downs on some systems.  
@@ -40,10 +39,7 @@ The background "waves" busy animation might cause slow downs on some systems.
 The blur effect might cause minor slow downs on some systems.  
 `Skin Settings > Background style > (change to overlay) `
 
-Having a large number of widgets can also cause slow downs.  
-Try to reduce the number of widgets that are active. If you like to have variety, DrInfernoo's AutoWidget addon can help with creating widgets that are randomly selected from a user configured list.  
-
-Widgets made from the Kodi library (e.g. library nodes, smart playlists) will always be faster than widgets from addons/plugins.
+Having a large number of widgets can also cause slow downs. Try to reduce the number of widgets that are active. If you like to have variety, DrInfernoo's AutoWidget addon can help with creating widgets that are randomly selected from a user configured list. Also, widgets made from the Kodi library (e.g. library nodes, smart playlists) will always be faster than widgets from addons/plugins.
 
 Finally, disabling background fanart altogether can give a performance boost.  
 `Skin Settings > Background > Fanart`
