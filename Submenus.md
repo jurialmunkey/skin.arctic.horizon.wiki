@@ -57,6 +57,6 @@ The **Showcase Hub** functions similarly to the [submenu hub](https://github.com
 
 In addition, the showcase hub also displays a background showcase which is based off the hub widget for the *main* menu item.
 
-You can also use the Showcase Hub on the main menu in place of the fullscreen widget.
-`Skin Settings > Home > Use showcase hub for fullscreen widget`
+You can also use the Showcase Hub on the main menu in place of the fullscreen widget.  
+`Skin Settings > Home > Use showcase hub for fullscreen widget`  
 Now the showcase hub will show for any main menu item that doesn't have any normal widgets set (you can still set hub widgets for each section, however).
