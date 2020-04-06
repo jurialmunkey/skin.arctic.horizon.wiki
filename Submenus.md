@@ -56,3 +56,7 @@ When that submenu item is highlight, the hub widget set will be displayed undern
 The **Showcase Hub** functions similarly to the [submenu hub](https://github.com/jurialmunkey/skin.arctic.horizon/wiki/Submenus#submenu-hub). Like the submenu hub, the showcase hub is a special window that displays your submenu items as a row of items with associated hub widgets underneath.
 
 In addition, the showcase hub also displays a background showcase which is based off the hub widget for the *main* menu item.
+
+You can also use the Showcase Hub on the main menu in place of the fullscreen widget.
+`Skin Settings > Home > Use showcase hub for fullscreen widget`
+Now the showcase hub will show for any main menu item that doesn't have any normal widgets set (you can still set hub widgets for each section, however).
