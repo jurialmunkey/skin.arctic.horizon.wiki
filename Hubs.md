@@ -52,3 +52,5 @@ Each submenu item can also have its own individual hub widget that will be used 
 <img src="https://i.imgur.com/93Hd3ls.jpg" width="50%" />
 
 <img src="https://i.imgur.com/U9BUah4.jpg" width="50%" />
+
+<img src="https://i.imgur.com/bzyY24k.jpg" width="50%" />
