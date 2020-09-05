@@ -41,7 +41,7 @@ In the home customisation menu, setting a single image background for a submenu 
 
 <img src="https://i.imgur.com/eyzxq1Z.jpg" width="50%" /><br><br>
 
-Additionally, it is possible to disable the icon and have the text centered by choosing the blank first icon in the customisation dialog
+Choosing the blank first icon in the customisation dialog will disable the icon and cause the text to be centered.
 
 <img src="https://i.imgur.com/nVGW4P8.jpg" width="50%" />
 
