@@ -1,6 +1,6 @@
 ### Hub windows
 
-Hubs are special windows that display the submenu items with an attached *hub* widgets underneath. 
+Hubs are special windows that display the submenu items with attached *hub* widgets underneath. 
 
 There are two types of hub window:
 * Submenu
