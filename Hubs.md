@@ -33,4 +33,22 @@ Each main menu item can have its own hub window. Using a hub window is as simple
 
 <img src="https://i.imgur.com/8zNhMpg.jpg" width="50%" />
 
-### Setting up widgets
+### Configuring hub widgets
+
+To set a default hub widget for *all* submenu items, add a hub widget to the main menu item.
+
+`Skin Settings > Customise home menu > Widget - Fullscreen and hub > Choose hub widget`
+
+Additionally, the fullscreen widget for the showcase hub is set in this dialog.
+
+<img src="https://i.imgur.com/QkXtbbh.jpg" width="50%" />
+
+<img src="https://i.imgur.com/e42yDok.jpg" width="50%" />
+
+Each submenu item can also have its own individual hub widget that will be used when that particular submenu item is focused. Set these for the submenu items in the same way that you would set them for the main menu item - just first open up the submenu customisation dialog.
+
+`Skin Settings > Customise home menu > Submenu > Widget - Fullscreen and hub > Choose hub widget`
+
+<img src="https://i.imgur.com/93Hd3ls.jpg" width="50%" />
+
+<img src="https://i.imgur.com/U9BUah4.jpg" width="50%" />
