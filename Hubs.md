@@ -24,9 +24,9 @@ The showcase hub more closely resembles the home screen by displaying the submen
 
 #### Classic Hub
 
-The classic hub uses the original hub style found in one of my other skins, Eminence, which introduced the concept of hubs to Kodi. The classic hub has a large landscape image of the widget item on the left with a list of submenu categories on the right.
+The classic hub uses the original hub style found in one of my other skins, Eminence, which introduced the concept of hubs to Kodi. The classic hub has a large landscape image of the widget item on the right with a list of submenu categories on the left.
 
-<img src="https://i.imgur.com/BzDgzBS.jpg" width="50%" />
+<img src="https://i.imgur.com/14InYdK.jpg" width="50%" />
 
 ### Using the hub window
 Each main menu item can have its own hub window. Using a hub window is as simple as setting the Action of the main menu item to open the hub.
